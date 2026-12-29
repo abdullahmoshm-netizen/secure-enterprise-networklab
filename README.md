@@ -1,53 +1,71 @@
-# Secure Enterprise Network Lab
+# Enterprise Network Infrastructure Lab
 
-A secure enterprise network designed and implemented using Cisco Packet Tracer.
+A practical enterprise network infrastructure lab designed and implemented using Cisco Packet Tracer.
 
 ## Project Overview
 
-This project demonstrates the design and configuration of a small enterprise network with a focus on network segmentation, access-layer security, and management connectivity.
+This project demonstrates a single-site enterprise network with VLAN segmentation, Layer 3 switching, inter-VLAN routing, network services, and access-layer security.
 
-## Technologies & Tools
+## Network Topology
 
-- Cisco Packet Tracer
-- Cisco IOS
-- VLANs
+The network consists of:
+- 1 Edge Router
+- 1 Layer 3 Distribution Switch
+- 2 Access Switches
+- 1 Server
+- 6 End Devices
+
+## Technologies & Features
+
+- VLAN Segmentation
+- Layer 3 Switching
+- Inter-VLAN Routing
+- 802.1Q Trunking
+- DHCP Configuration
+- DNS Configuration
 - Port Security
-- Sticky MAC Address
-- Management VLAN
-- IP Addressing
+- Sticky MAC Address Learning
 - Network Connectivity Testing
 
-## Security Configuration
+## VLAN & IP Addressing
 
-### Port Security
-Port Security was configured on access switch ports to control which devices are allowed to connect to the network.
+| VLAN | Name | Network | Default Gateway |
+|---|---|---|---|
+| 10 | IT | 192.168.10.0/24 | 192.168.10.1 |
+| 20 | USERS | 192.168.20.0/24 | 192.168.20.1 |
+| 30 | SERVERS | 192.168.30.0/24 | 192.168.30.1 |
 
-### Sticky MAC
-Sticky MAC address learning was enabled to dynamically learn and secure connected devices' MAC addresses.
+**Server Configuration:**
+- IP Address: `192.168.30.10`
+- DNS Server: `192.168.30.10`
+- DHCP Services: Enabled
 
-### Management VLAN
-A dedicated Management VLAN was configured for switch management.
+## Network Security
 
-- VLAN: 60
-- Management IP: 192.168.60.3/24
-- Default Gateway: 192.168.60.1
+Port Security is configured on access ports using:
+- Maximum of one secure MAC address per port.
+- Sticky MAC address learning.
+- Restrict violation mode.
+
+## Verification & Testing
+
+The following tests were performed:
+- DHCP address assignment.
+- DNS hostname resolution.
+- Inter-VLAN connectivity.
+- Server reachability using IP address.
+- Hostname-based ping testing.
+- Port Security verification.
 
 ## Project Files
 
-- `Cisco Network Project.pkt` — Cisco Packet Tracer project file.
-- `Cisco Network Project3.pdf` — Project documentation.
+- `Cisco Network Project.pkt` – Cisco Packet Tracer project file.
+- `Cisco Network Project3.pdf` – Project documentation and implementation details.
 
-## Skills Demonstrated
+## Tools
 
-- Cisco switch configuration
-- VLAN configuration
-- Network security
-- Port Security
-- MAC address security
-- Switch management
-- IP addressing
-- Network troubleshooting
+- Cisco Packet Tracer
 
 ## Author
 
-Abdullah
+**Abdullah AlMethan**
